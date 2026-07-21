@@ -1,8 +1,7 @@
-# Hi, I am Vanya Kapoor
-🎓 B.Tech Student at VIT Bhopal University  
-💻 Interested in learning Programming and Web Development  
-📚 Currently learning new technologies and working on basic projects  
-
+# Hi, I am Vanya Kapoor  
+Computer Science student @ VIT Bhopal • Building with C++, Python & Web Dev
+Learning DSA one problem at a time | Exploring AI, Open Source & Creative Tech
+Currently turning ideas into projects that solve real problems.
 ## Goals
 - Improve Problem-Solving Skills  
 - Learn Web Development  
